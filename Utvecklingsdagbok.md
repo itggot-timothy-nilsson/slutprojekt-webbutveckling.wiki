@@ -1,3 +1,16 @@
+##2018-04-27
+## Vad har jag gjort?
+ * Gjort klart layout i html och css samt påbörjat min index sida.
+ * Lagt in bilder på layout skisser
+
+## Vad har jag lärt mig/vad var svårt?
+Jag har lärt mig hur man gjorde en meny med vanliga bilder utan materialicons
+
+## Vad ska du göra nästa gång?
+Jag ska göra klart min index sida och påbörja nästa sida
+
+
+##2018-04-20
 ## Vad har jag gjort?
 * Gjort klart min layout skiss
 * Gjort klart min planering inför projektet
