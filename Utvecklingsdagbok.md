@@ -1,4 +1,15 @@
-##2018-04-27
+## 2018-05-04
+## Vad har jag gjort?
+ * Gjort klart min första sidan helt och börjat på min media sida
+ * Påbörjade slideshow med css och html
+
+## Vad har jag lärt mig/vad var svårt?
+Jag har lärt mig hur man gör en slideshow vilket var väldigt krävande.
+
+## Vad ska du göra nästa gång?
+Jag ska fortsätta på min media sida och förhoppnings börja på min news sida.
+
+## 2018-04-27
 ## Vad har jag gjort?
  * Gjort klart layout i html och css samt påbörjat min index sida.
  * Lagt in bilder på layout skisser
