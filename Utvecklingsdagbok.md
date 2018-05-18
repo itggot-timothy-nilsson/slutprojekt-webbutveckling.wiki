@@ -1,3 +1,14 @@
+## 2018-05-18
+## Vad har jag gjort?
+ * Gjort nästan klart min media sida och har även börjat lite smått med news sidan.
+ * Gjort så att min meny är funktionell.
+
+## Vad har jag lärt mig/vad var svårt?
+Jag har inte lärt mig något speciellt och jag har inte heller stött på några större problem
+
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag göra klart både min media sida och news sida och börja på desktop.
+
 ## 2018-05-04
 ## Vad har jag gjort?
  * Gjort klart min första sidan helt och börjat på min media sida
