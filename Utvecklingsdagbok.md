@@ -1,3 +1,18 @@
+## 2018-05-25
+## Vad har jag gjort?
+* Gjort klart min news sida samt redesignat alla sidor till desktop version
+* Fixat en lite spritesheet
+* Fixat minify
+* Finslipat alla delsidor
+* Media-query funkar
+
+## Vad jag lärt mig/vad var svårt
+* Det var svårt att få in spritesheet i css istället för att länka bilder i html.
+* Det var svårt att tänka ut en lösning för hur desktop sidan skulle se ut.
+
+## Vad ska jag göra nästa gång?
+Möjligtvis finslipa eller komplettera.
+
 ## 2018-05-18
 ## Vad har jag gjort?
  * Gjort nästan klart min media sida och har även börjat lite smått med news sidan.
